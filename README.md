@@ -3,3 +3,4 @@
 - 💞️ I’m looking to collaborate on any fun project, maybe not full time though.
 - 📫 Reach me via email.
 - ⚡ Fun fact: I'm homeschooled.
+- 📃 (っᵔ ᵕ ᵔ)っ ⸝♡ [My Website](https://www.UrGuavaSweet.com/TASGuy/)
